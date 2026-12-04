@@ -1,0 +1,46 @@
+{
+  "name": "SecurEat",
+  "short_name": "SecurEat",
+  "description": "Food Safety Assistant - Track grocery inventory and get real-time food recall alerts",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "health", "safety", "productivity"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "My Pantry",
+      "short_name": "Pantry",
+      "description": "View and manage your grocery inventory",
+      "url": "/?page=pantry",
+      "icons": [
+        {
+          "src": "/favicon.svg",
+          "sizes": "any"
+        }
+      ]
+    },
+    {
+      "name": "Food Recalls",
+      "short_name": "Recalls",
+      "description": "View latest food recall notices",
+      "url": "/?page=recalls",
+      "icons": [
+        {
+          "src": "/favicon.svg",
+          "sizes": "any"
+        }
+      ]
+    }
+  ]
+}

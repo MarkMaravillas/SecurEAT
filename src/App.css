@@ -1,1 +1,61 @@
 /* Custom styles if needed beyond Tailwind */
+
+/* Responsive Design - Media Queries for Documentation */
+
+/* Mobile devices (up to 768px) */
+@media (max-width: 768px) {
+  /* Adjust navigation for mobile */
+  nav .flex {
+    flex-direction: column;
+    padding: 0.5rem;
+  }
+
+  nav .space-x-4 > * + * {
+    margin-left: 0;
+    margin-top: 0.5rem;
+  }
+
+  /* Adjust grid layouts for mobile */
+  .grid-cols-3 {
+    grid-template-columns: 1fr;
+  }
+
+  /* Adjust font sizes for mobile */
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  /* Adjust padding for mobile */
+  .px-4 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .py-12 {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}
+
+/* Tablet devices (769px to 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Adjust grid layouts for tablet */
+  .grid-cols-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Adjust font sizes for tablet */
+  h1 {
+    font-size: 2.5rem;
+  }
+}
+
+/* Desktop devices (1025px and above) */
+@media (min-width: 1025px) {
+  /* Desktop styles handled by Tailwind's default utilities */
+  /* This media query documents the desktop breakpoint */
+}
