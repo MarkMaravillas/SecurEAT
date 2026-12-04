@@ -63,7 +63,7 @@ Click **"Deploy"**
 Once you have the deployment URL, update README.md line 6:
 
 ```markdown
-**Live Deployment:** https://your-app-name.vercel.app
+**Live Deployment:** https://markmaravillas.github.io/SecurEAT/
 ```
 
 ## Method 2: Deploy via Vercel CLI
@@ -104,7 +104,7 @@ Vercel will deploy and provide a URL.
 
 Add your deployment URL to line 6 of README.md:
 ```markdown
-**Live Deployment:** https://your-app-name.vercel.app
+**Live Deployment:** https://markmaravillas.github.io/SecurEAT/
 ```
 
 ### Test PWA Installation

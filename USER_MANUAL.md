@@ -5,7 +5,7 @@
 ### Accessing the Application
 
 1. **Open your web browser** (Chrome or Edge recommended for full functionality)
-2. **Navigate to:** [Deployment URL - to be filled after deployment]
+2. **Navigate to:** https://markmaravillas.github.io/SecurEAT/
 3. **The home page will load** displaying the SecurEat interface
 
 ### System Requirements

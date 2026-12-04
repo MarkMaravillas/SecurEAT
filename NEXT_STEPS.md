@@ -37,33 +37,18 @@
 
 ## What You Need to Do 🔧
 
-### 1. Deploy to Vercel (Estimated time: 10-15 minutes)
+### 1. Deploy to GitHub Pages (✅ COMPLETED)
 
-**Follow DEPLOYMENT_GUIDE.md**
+**Deployment URL:** https://markmaravillas.github.io/SecurEAT/
 
-**Quick Steps:**
-1. Push code to GitHub:
-   ```bash
-   cd C:\Users\Nard\source\SecurEat
-   git add .
-   git commit -m "Final Project: PWA, voice input, offline access"
-   git push
-   ```
-
-2. Go to https://vercel.com
-3. Sign up/login with GitHub
-4. Click "Add New Project" → "Import Project"
-5. Select `MarkMaravillas/SecurEAT` repository
-6. Click "Deploy"
-7. Wait for deployment (1-3 minutes)
-8. Get your URL (e.g., `https://secureat.vercel.app`)
+**Status:** ✅ Successfully deployed with GitHub Actions workflow
 
 ### 2. Update Documentation with Deployment URL (5 minutes)
 
 **Files to update:**
-- `README.md` - Line 6: Add your Vercel URL
-- `FINAL_DOCUMENTATION.md` - Update any references to localhost
-- `USER_MANUAL.md` - Update installation instructions with Vercel URL
+- `README.md` - Line 6: Add your GitHub Pages URL (✅ Done)
+- `FINAL_DOCUMENTATION.md` - Update any references to localhost (✅ No changes needed)
+- `USER_MANUAL.md` - Update installation instructions with GitHub Pages URL (✅ Done)
 
 ### 3. Record Video Demonstration (10-15 minutes)
 
@@ -153,17 +138,17 @@ Upload the PDF to your LMS.
 - Create submission PDF: 5 minutes
 - Submit: 2 minutes
 
-**Total: ~50 minutes**
+**Total: ~35 minutes** (deployment already completed)
 
 ## Quick Checklist
 
-- [ ] Code pushed to GitHub
-- [ ] Deployed to Vercel
-- [ ] Deployment URL documented
+- [x] Code pushed to GitHub
+- [x] Deployed to GitHub Pages
+- [x] Deployment URL documented
 - [ ] Video recorded (5-7 minutes)
 - [ ] Documentation converted to PDF
 - [ ] Google Drive folder created
-- [   ] Submission PDF created
+- [ ] Submission PDF created
 - [ ] Uploaded to LMS
 
 ## Files Created

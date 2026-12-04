@@ -8,7 +8,7 @@ SecurEat is a digital pantry assistant that helps families stay safe from contam
 
 ## Deployment
 
-**Live Deployment:** [Vercel URL - to be added after deployment]
+**Live Deployment:** https://markmaravillas.github.io/SecurEAT/
 **GitHub Repository:** https://github.com/MarkMaravillas/SecurEAT
 
 ## Technologies Used
